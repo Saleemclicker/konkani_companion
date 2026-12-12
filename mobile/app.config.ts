@@ -35,7 +35,7 @@ function localEnv(name: string): string | undefined {
   }
 }
 const OWNER = localEnv("EXPO_OWNER") ?? "boybotherees-team";
-const EAS_PROJECT_ID = localEnv("EAS_PROJECT_ID") ?? "c4f29de6-4941-4a89-979d-e50ea89e075c";
+const EAS_PROJECT_ID = localEnv("EAS_PROJECT_ID") ?? "";
 
 // Google Sign-In: with GoogleService-Info.plist the plugin reads everything from it;
 // otherwise iOS needs the reversed client id as a URL scheme.
